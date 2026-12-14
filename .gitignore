@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+*.db*
+*.sqlite*
+.source
+backups/
+documents/
+*.html
+!preview.html
